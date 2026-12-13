@@ -684,3 +684,13 @@ echo "🚀 Dual Core OS - The Future of Computing!"
 Last Updated: December 6, 2025
 Copyright © 2025 Safeway Guardian, Nicolas E. Santiago
 Powered by DeepSeek AI Research Technology
+
+## Index
+
+The contents of this repository, in reading order:
+
+1. `1. TECHNICAL IMPLEMENTATION`
+2. `2. WHITE PAPER`
+3. `3. DUAL CORE OS UI`
+4. `4. COMPLETE DUAL CORE OS PACKAGE`
+5. `5. MISSING COMPONENTS PACKAGE`
